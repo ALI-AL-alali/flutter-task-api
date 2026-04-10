@@ -6,7 +6,7 @@
       "avatar": "https://i.pravatar.cc/150?img=1",
       "title": "First Post",
       "content": "This is the first post content...",
-      "created_at": "2025-10-13T18:45:00",
+      "created_at": "2026-01-13T18:45:00",
       "comments_count": 2
     },
     {
@@ -15,7 +15,16 @@
       "avatar": "https://i.pravatar.cc/150?img=2",
       "title": "Flutter UI Design",
       "content": "Building beautiful UI in Flutter is easy...",
-      "created_at": "2025-10-12T12:30:00",
+      "created_at": "2026-02-10T12:30:00",
+      "comments_count": 1
+    },
+    {
+      "id": 3,
+      "author": "Mohamed",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "title": "Clean Architecture",
+      "content": "Organizing code makes apps scalable and maintainable...",
+      "created_at": "2026-03-05T09:15:00",
       "comments_count": 1
     }
   ],
@@ -26,14 +35,28 @@
       "post_id": 1,
       "name": "Omar",
       "content": "Great post!",
-      "created_at": "2025-10-13T19:00:00"
+      "created_at": "2026-01-13T19:00:00"
     },
     {
       "id": 2,
       "post_id": 1,
       "name": "Lina",
       "content": "Very helpful!",
-      "created_at": "2025-10-13T20:00:00"
+      "created_at": "2026-01-13T20:00:00"
+    },
+    {
+      "id": 3,
+      "post_id": 2,
+      "name": "Khaled",
+      "content": "Nice UI explanation!",
+      "created_at": "2026-02-10T13:00:00"
+    },
+    {
+      "id": 4,
+      "post_id": 3,
+      "name": "Nour",
+      "content": "Clean architecture is the key 🔥",
+      "created_at": "2026-03-05T10:00:00"
     }
   ]
 }
